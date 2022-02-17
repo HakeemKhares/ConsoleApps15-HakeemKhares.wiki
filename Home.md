@@ -1,4 +1,4 @@
-# Student Name: Hakeem Khares' Home Page 
+Hakeem Khares' Home Page 
 ## Student ID: {22136574}
 
 [Markdown Guide](https://www.markdownguide.org/getting-started/)
