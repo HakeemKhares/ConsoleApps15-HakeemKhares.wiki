@@ -81,9 +81,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. It has an ugly interface.
+2. More types of unit could be used to make the app more useful. 
+3. An option to restart the program instead of it being instant. 
+4. Having buttons or selectors to pick instead of a number. 
+5. Being able to view the result in various different units at a time. 
