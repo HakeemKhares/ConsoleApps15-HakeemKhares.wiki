@@ -1,6 +1,6 @@
 # Wiki Home Page: Hakeem Khares ID: 22136574
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
-## Course: BSc Cyber Security
+## Course: MSci Cyber Security
 A paragraph of your interests in computing and why you enrolled in your course
 ## CO453 Lesson : Thursday 09:00 Nick
 1. [App01: Distance Converter](https://github.com/HakeemKhares/ConsoleApps15-HakeemKhares/wiki/App01:-Distance-Converter)   
