@@ -75,8 +75,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Doesn't allow the user to see all their options at once.
+2. Could use separate calculations for BAME groups.
+3. Separate calculation for pregnant women and children. 
+4. Needs a nicer looking interface.
+5. Application can take imperial measurements in one go. The program would be able to read 5"11 rather than two separate inputs.
