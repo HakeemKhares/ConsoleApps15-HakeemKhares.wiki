@@ -54,16 +54,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 3. Outputting results
 4. Displaying a message to BAME groups    
 
-*Please replace this example console screen shot*    
 
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
+![BMI Calculator](https://github.com/HakeemKhares/ConsoleApps15-HakeemKhares/blob/master/ConsoleAppProject/App02/Evidence/App%20Selector.PNG)  
+![BMI Calculator](https://github.com/HakeemKhares/ConsoleApps15-HakeemKhares/blob/master/ConsoleAppProject/App02/Evidence/Working%20App.PNG)  
+![BMI Calculator](https://github.com/HakeemKhares/ConsoleApps15-HakeemKhares/blob/master/ConsoleAppProject/App02/Evidence/error%20message.PNG)    
 
-### Web Screen Shots 
-*Please replace or remove these web example screen shots*    
-
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
     
 ### BMI Chart Used
 
