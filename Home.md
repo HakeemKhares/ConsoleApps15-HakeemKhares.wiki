@@ -4,7 +4,7 @@
 A paragraph of your interests in computing and why you enrolled in your course
 ## CO453 Lesson : Thursday 09:00 Nick
 1. [App01: Distance Converter](https://github.com/HakeemKhares/ConsoleApps15-HakeemKhares/wiki/App01:-Distance-Converter)   
-2. [App02: BMI Calculator]()   
+2. [App02: BMI Calculator](https://github.com/HakeemKhares/ConsoleApps15-HakeemKhares/wiki/App02:-Body-Mass-Index-Calculator)   
 3. [App03: Student Marks]()   
 4. [App04: Social Network]()
 5. [App05: RPS Game]()
