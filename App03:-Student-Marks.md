@@ -11,10 +11,6 @@ The first version of this application will allow a tutor to enter a single mark 
 6. A Mobile phone version of the App which can save, open and edit the student and their marks
 7. Add code to display the student grades as a pie chart.
 
-[Adding Student Marks in a Web Page](https://www.youtube.com/watch?v=c5IdbdZGIbg&ab_channel=DerekPeacock)     
-
-[Adding a Google Chart to the Web Version](https://github.com/BNU-CO453/ConsoleApps15/wiki/Adding-Google-Charts)
-
 | Mark Range | Grade | Classification |
 | :----: | :----: | ---- |
 | 70-100 | A | First Class |
@@ -22,11 +18,7 @@ The first version of this application will allow a tutor to enter a single mark 
 | 50-59 | C | Lower Second Class |
 | 40-49 | D | Third Class |
 | 0-39 | F | Fail |
-## Design
-### UML: Use Case Diagram
-*to be inserted by the student*
-### UML: Class Diagram 
-*to be inserted by the student*
+
 ## Testing
 
 ### Console Screen Shot
@@ -38,12 +30,10 @@ The first version of this application will allow a tutor to enter a single mark 
 ![App03](https://github.com/HakeemKhares/ConsoleApps15-HakeemKhares/blob/master/ConsoleAppProject/App03/Evidence/4.PNG)
 ![App03](https://github.com/HakeemKhares/ConsoleApps15-HakeemKhares/blob/master/ConsoleAppProject/App03/Evidence/5.PNG)
 
-### Results of Unit Testing
-*Unit testing screen shot to be inserted by the student*
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Cannot Exceed the amount of students 
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Cannot increase or decrease the number of students 
+2. Cannot change student names
+3. Cannot change grade boundaries
+4. Marks must be out of 100
+5. Should add option to view individual students mark and grade
