@@ -31,7 +31,6 @@ The first version of this application will allow a tutor to enter a single mark 
 ![App03](https://github.com/HakeemKhares/ConsoleApps15-HakeemKhares/blob/master/ConsoleAppProject/App03/Evidence/5.PNG)
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
 1. Cannot increase or decrease the number of students 
 2. Cannot change student names
 3. Cannot change grade boundaries
