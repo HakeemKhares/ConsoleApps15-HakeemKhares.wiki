@@ -46,8 +46,8 @@ The user can:-
 
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
+1. Would need an active server to provide live updates on likes and comments.
+2. 
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
