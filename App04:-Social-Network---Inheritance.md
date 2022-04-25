@@ -47,7 +47,7 @@ The user can:-
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Would need an active server to provide live updates on likes and comments.
-2. 
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+2. Make images visible instead of just filenames
+3. Add login page to veify users.
+4. Ability to follow specific users.
+5. Have a catered news feed to provide posts relevant to the users. (Perhaps based on precious posts.)
