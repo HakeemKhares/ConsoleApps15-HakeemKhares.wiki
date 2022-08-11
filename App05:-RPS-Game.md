@@ -45,11 +45,11 @@ The application should:
 ![RSP Image](https://github.com/HakeemKhares/ConsoleApps15-HakeemKhares/blob/master/ConsoleAppProject/App05/Evidance.PNG)
 ### Game Walkthrough (20 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
-*An live demonstration or video example of loosing the game*
+*An live demonstration or video example of losing the game*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. A way to save the score of the user under a name they input. 
+2. Add various game modes to add a competitive aspect to the game. (Best of 3, Player VS Player, See who can beat the computer the most in a row.)
+3. Design an interface to improve aesthetics. 
+4. The game so far can only be played on a single machine, add a way to play with people on other machines.
+5. 
