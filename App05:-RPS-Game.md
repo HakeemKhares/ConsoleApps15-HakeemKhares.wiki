@@ -52,4 +52,4 @@ The application should:
 2. Add various game modes to add a competitive aspect to the game. (Best of 3, Player VS Player, See who can beat the computer the most in a row.)
 3. Design an interface to improve aesthetics. 
 4. The game so far can only be played on a single machine, add a way to play with people on other machines.
-5. 
+5. Add a life system so people can only play a certain amount of times. This plays into the game mode suggestion, as it allows people to play more competitively, it can be used in a variety of ways. 
